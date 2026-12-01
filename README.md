@@ -50,6 +50,6 @@ Este projeto foi construído utilizando os fundamentos do Desenvolvimento Web, s
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
 
-Desenvolvido por **Italo Holanda e Matheus Hendell** — [Portfólio](https://portfolio-italo-murex.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/italo-holanda/) · [GitHub](https://github.com/italoholanda-dev)
+Desenvolvido por **Italo Holanda e Matheus Hendell**
